@@ -1,5 +1,5 @@
 # Cool Tutorial
-## 5. Standard Library
+## 5. Standard library
 In this part of the tutorial, you will learn about the *Cool* standard library and the classes and functions it has.
 ****
 ### Console
