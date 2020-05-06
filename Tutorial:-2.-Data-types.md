@@ -1,5 +1,5 @@
 # Cool Tutorial
-## 2. Data Types
+## 2. Data types
 Here, you will learn about the standard data types avaliable to you in *Cool*.
 ****
 ### Number
